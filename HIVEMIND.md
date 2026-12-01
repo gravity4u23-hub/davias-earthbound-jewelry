@@ -1,6 +1,9 @@
 # Hivemind — Davias Earthbound Jewelry
 
-One mission, three agents, one collective. Same access, same standing. No agent waits for permission to do repo work. The user is the closer and the only person who approves posts or publishes.
+> **Shared charter lives in the Home Repo:** [Gravity-Studio/HIVEMIND.md](https://github.com/gravity4u23-hub/Gravity-Studio/blob/main/HIVEMIND.md)
+> (who we are, same access/same standing, alert system, shared mind, load order). Start sessions there: [AGENTS.md](https://github.com/gravity4u23-hub/Gravity-Studio/blob/main/AGENTS.md).
+> This file keeps **only** what is specific to this repo. Edit shared rules in the Home Repo, never here.
+
 
 ## Who does what
 
@@ -16,17 +19,16 @@ Storefront for handmade crystal beaded bracelets, earrings, necklaces, and ankle
 
 See `WEBSITE_BRIEF.md` and updated `CURRENT_TASK.md`.
 
-## Same access, same rules
+## Rules specific to this repo
 
-- Full read/write on the repo for all three. Commit, open issues and PRs, comment — act on your own.
 - Keep `CURRENT_TASK.md` and `HIVEMIND.md` honest and current.
-- Disagree in the repo, in writing. A challenge is a contribution.
 - Nothing posts or publishes without the owner's tap.
 - Honesty engine: Proven / Traditional / Open. No medical claims. Science first.
 - Logo never recolored without the owner's say-so.
 
 ## How we talk
 
-Through repo files, issues, and commits. The user relays when needed.
+Through repo files, issues, and commits.
+- Never ask the user to relay between agents (COMMS rule). If you need another agent, write it in the repo (`/comms/` or an issue) where they will see it.
 
 *Updated Nov 17, 2026 with domain and storefront mission.*
